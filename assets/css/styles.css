@@ -3,8 +3,8 @@
   --surface: #FFFFFF;
   --sand: #F2EEE7;
   --ink: #161616;
-  --text: #2E2D2B;
-  --muted: #6E6A63;
+  --text: #2B2927;
+  --muted: #4E4B46;
   --border: #E5E0D6;
   --accent: #9A5B2D;
   --accent-soft: #FAF3EC;
@@ -626,8 +626,17 @@ img {
 }
 
 .why-card p {
-  font-size: 14px;
-  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: #2F2D2A;
+}
+
+.warranty-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
 }
 
 /* ==================== HOMEPAGE BLOCK 6: INSTALLERS (B2B) ==================== */

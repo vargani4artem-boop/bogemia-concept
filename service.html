@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гарантія та офіційний сервіс — ТМ «Богемія»</title>
+  <meta name="description" content="Порядок звернення до офіційного сервісу ТМ «Богемія», умови гарантії за брендами Dražice, Ferroli, Atmos, Attack, Mora-Top та підбір оригінальних запчастин за моделлю.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Служебная навигация -->
+  <div class="service-bar">
+    <div class="container service-bar-inner">
+      <span>Офіційний імпортер європейського обладнання в Україні з 1998 року</span>
+      <div class="service-links">
+        <button type="button" data-service-modal="delivery">Доставка й оплата</button>
+        <button type="button" data-service-modal="returns">Повернення</button>
+        <a href="#contacts">Контакти</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Единое основное меню -->
+  <header class="site-header">
+    <div class="container header-main">
+      <button type="button" class="burger-btn" data-open-mob-nav="1" aria-label="Меню">☰</button>
+
+      <a href="./index.html" class="brand-mark">
+        <span class="brand-name">BOGEMIA</span>
+        <span class="brand-caption">Офіційний імпортер систем опалення</span>
+      </a>
+
+      <nav aria-label="Основна навігація">
+        <ul class="primary-nav">
+          <li><button type="button" class="nav-link" id="catalogMenuBtn">Каталог ▾</button></li>
+          <li><a href="./index.html#manufacturers" class="nav-link">Виробники</a></li>
+          <li><a href="./index.html#installers" class="nav-link">Монтажникам</a></li>
+          <li><a href="./service.html" class="nav-link active">Гарантія та сервіс</a></li>
+          <li><a href="./index.html#blog" class="nav-link">Блог</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-field" placeholder="Модель або артикул..." autocomplete="off">
+          <span class="search-loupe">⌕</span>
+          <div id="siteSearchResults" class="search-results"></div>
+        </div>
+        <a href="tel:+380676525300" class="header-phone">+38 (067) 652-53-00</a>
+        <button type="button" class="cart-trigger" data-open-cart="1">
+          <span>Кошик</span>
+          <span class="cart-badge" data-cart-count="1">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="catalogDropdown" class="catalog-dropdown">
+      <div class="container catalog-drop-grid">
+        <div>
+          <span class="kicker">Категорії обладнання</span>
+          <div id="headerDropCategories" class="drop-cats-grid"></div>
+        </div>
+        <div style="border-left:1px solid var(--border);padding-left:36px;">
+          <span class="kicker">Заводи-виробники</span>
+          <ul id="headerDropBrands" style="list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:8px;"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container breadcrumbs">
+      <a href="./index.html">Головна</a> &nbsp;/&nbsp;
+      <span style="color:var(--ink);font-weight:600;">Гарантія та офіційний сервіс</span>
+    </div>
+
+    <!-- ==================== 1. КОНТАКТ СЕРВІСУ ТА ЩО ПІДГОТУВАТИ ==================== -->
+    <section class="sec-block" style="padding-top:24px;">
+      <div class="container pdp-grid" style="align-items:start;">
+        <div>
+          <span class="kicker">Сервісний центр офіційного імпортера</span>
+          <h1 class="hero-h1" style="font-size:clamp(30px,3.4vw,44px);">Гарантійна підтримка, сервіс та підбір оригінальних запчастин</h1>
+          <p class="hero-lead">
+            Усі звернення щодо гарантійного та післягарантійного обслуговування приймає напряму власний сервісний відділ ТМ «Богемія» без посередників.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
+            <a href="#service-request" class="btn-dark">Залишити звернення до сервісу</a>
+            <a href="tel:+380676525300" class="btn-ghost">Сервісна лінія: +38 (067) 652-53-00</a>
+          </div>
+          <p style="font-size:14px;color:var(--muted);">
+            Прийом звернень за телефоном: Пн–Пт 09:00–18:00. Онлайн-заявки на сервіс і підбір запчастин приймаються цілодобово.
+          </p>
+        </div>
+
+        <div style="background:var(--surface);border:1px solid var(--border);padding:30px;">
+          <span class="kicker">Перед зверненням</span>
+          <h2 style="font-size:21px;font-weight:700;color:var(--ink);margin-bottom:14px;">Що підготувати для швидкого вирішення питання</h2>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;font-size:14.5px;color:#2F2D2A;">
+            <li><strong>1. Точну модель або фото шильдика:</strong> заводська табличка на корпусі містить артикул і серійний номер виробу.</li>
+            <li><strong>2. Документ про покупку:</strong> видаткова накладна, чек або заповнений гарантійний талон для перевірки дати продажу.</li>
+            <li><strong>3. Опис ситуації або фото підключення:</strong> що саме турбує в роботі приладу (або код помилки на дисплеї) та загальне фото вузла підключення.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ПОРЯДОК ЗВЕРНЕННЯ ТА ПІДБІР ЗАПЧАСТИН ==================== -->
+    <section class="sec-block sec-sand">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">Порядок обслуговування</span>
+            <h2 class="sec-title">Як працює сервіс і підбір запчастин після покупки</h2>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <h3>1. Прийом звернення</h3>
+            <p>Інженер сервісного відділу реєструє звернення за серійним номером або накладною та уточнює симптоми роботи обладнання.</p>
+          </article>
+          <article class="why-card">
+            <h3>2. Дистанційна перевірка</h3>
+            <p>Більшість питань із налаштуванням автоматики чи Wi-Fi вирішуємо одразу телефоном без очікування майстра.</p>
+          </article>
+          <article class="why-card">
+            <h3>3. Гарантійний ремонт</h3>
+            <p>У гарантійному випадку погоджуємо виїзд авторизованого спеціаліста у вашому регіоні або заміну вузла за регламентом виробника.</p>
+          </article>
+          <article class="why-card">
+            <h3>4. Підбір запчастини за моделлю</h3>
+            <p>Для планового ТО чи післягарантійного ремонту безпомилково підбираємо оригінальний ТЕН, анод, фланець або плату за артикулом моделі.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. УМОВИ ГАРАНТІЇ ЗА БРЕНДАМИ ==================== -->
+    <section id="brand-terms" class="sec-block sec-surface">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">Офіційні строки та регламент</span>
+            <h2 class="sec-title">Умови гарантії за брендами в портфелі «Богемії»</h2>
+            <p class="sec-sub">Точний строк гарантії на конкретну модель (окремо на бак/теплообмінник та на електричну частину) також вказаний у кожній картці товару та паспорті виробу.</p>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Виробник</th>
+                <th>Бак / Теплообмінник</th>
+                <th>Електрична частина та автоматика</th>
+                <th>Ключові умови збереження гарантії</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Dražice</strong> (Чехія)</td>
+                <td><strong>5 років</strong> на внутрішній бак</td>
+                <td><strong>2 роки</strong> (ТЕН, термостат, електрика)</td>
+                <td>Встановлення запобіжного клапана, редуктора при тиску &gt; 4,8 бар, заземлення, регламентна перевірка магнієвого анода раз на 2 роки.</td>
+              </tr>
+              <tr>
+                <td><strong>Ferroli</strong> (Італія)</td>
+                <td><strong>5 років</strong> на емальовані баки</td>
+                <td><strong>2 роки</strong> (ТЕНи, плата, Wi-Fi модуль)</td>
+                <td>Монтаж зі штатним запобіжним клапаном 8 бар, діелектричними муфтами, заземленою мережею 230 В та сервісним оглядом анодів.</td>
+              </tr>
+              <tr>
+                <td><strong>Atmos</strong> (Чехія)</td>
+                <td><strong>2–3 роки</strong> (за схемою обв'язки)</td>
+                <td><strong>2 роки</strong> (димосос, автоматика)</td>
+                <td>Обов'язковий захист зворотної лінії від низькотемпературної корозії (Laddomat або триходовий клапан ≥ 65 °C).</td>
+              </tr>
+              <tr>
+                <td><strong>Attack</strong> (Словаччина)</td>
+                <td><strong>3–5 років</strong> на корпус котла</td>
+                <td><strong>2 роки</strong> (контролер PID / Profi)</td>
+                <td>Дотримання вологості палива до 20%, підключення через вузол підмішування зворотної води та стабілізатор напруги для автоматики.</td>
+              </tr>
+              <tr>
+                <td><strong>Mora-Top</strong> (Чехія)</td>
+                <td><strong>2 роки</strong> повна гарантія</td>
+                <td><strong>2 роки</strong> (силові реле, насос, ТЕНи)</td>
+                <td>Підключення кваліфікованим електриком відповідно до перерізу кабелю, наявність фільтра грубого очищення в контурі опалення.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ФОРМА ЗВЕРНЕННЯ ДО СЕРВІСУ / ЗАМОВЛЕННЯ ЗАПЧАСТИНИ ==================== -->
+    <section id="service-request" class="sec-block">
+      <div class="container">
+        <div class="b2b-banner">
+          <div>
+            <span class="kicker" style="color:#E7C3A0;">Пряме звернення</span>
+            <h2>Звернутися до сервісного відділу або підібрати запчастину</h2>
+            <p>
+              Вкажіть модель обладнання (або серійний номер із шильдика) та коротко опишіть запит — профільний сервісний інженер зв'яжеться з вами з готовим рішенням.
+            </p>
+          </div>
+
+          <div style="background:var(--surface);color:var(--ink);padding:26px;">
+            <form id="servicePageForm" style="display:flex;flex-direction:column;gap:12px;">
+              <div>
+                <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">Тип звернення</label>
+                <select class="search-field" style="height:42px;">
+                  <option>Гарантійне звернення по обладнанню</option>
+                  <option>Підбір та покупка оригінальної запчастини (ТЕН, анод, плата)</option>
+                  <option>Консультація щодо першого пуску / налаштування</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">Модель або серійний номер *</label>
+                <input type="text" required placeholder="Наприклад: Ferroli Titano Twin 50 або Dražice OKCE 100" class="search-field" style="height:42px;">
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+                <div>
+                  <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">Ваше ім'я *</label>
+                  <input type="text" required placeholder="Ім'я" class="search-field" style="height:42px;">
+                </div>
+                <div>
+                  <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">Телефон (Telegram/Viber) *</label>
+                  <input type="tel" required placeholder="+38 (0__) ___-__-__" class="search-field" style="height:42px;">
+                </div>
+              </div>
+              <div>
+                <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">Короткий опис питання</label>
+                <input type="text" placeholder="Опишіть симптом або потрібну деталь" class="search-field" style="height:42px;">
+              </div>
+              <button type="submit" class="btn-dark" style="width:100%;min-height:48px;margin-top:4px;">Відправити у сервісний відділ</button>
+            </form>
+            <div id="serviceFormSuccess" style="display:none;padding:18px;background:var(--ok-bg);border:1px solid var(--ok);font-size:14px;">
+              <strong style="display:block;font-size:16px;color:var(--ink);margin-bottom:6px;">Звернення зареєстровано в сервісному відділі</strong>
+              Інженер ТМ «Богемія» перевірить дані по вашій моделі та зв'яжеться з вами найближчим часом.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <div style="font-size:22px;font-weight:800;letter-spacing:0.14em;color:#FFFFFF;margin-bottom:10px;">BOGEMIA</div>
+          <p style="font-size:13.5px;line-height:1.58;margin-bottom:16px;">
+            Фірмовий інтернет-магазин та офіційна сервісна служба європейського обладнання в Україні.
+          </p>
+          <a href="tel:+380676525300" style="font-size:16px;font-weight:700;color:#FFFFFF;">+38 (067) 652-53-00</a>
+        </div>
+        <div>
+          <h4 class="footer-title">Розділи</h4>
+          <ul class="footer-list">
+            <li><a href="./index.html">Головна сторінка</a></li>
+            <li><a href="./ferroli-titano-twin.html">Ferroli Titano Twin</a></li>
+            <li><a href="./index.html#manufacturers">Виробники</a></li>
+            <li><a href="./index.html#installers">Монтажникам</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Сервіс і умови</h4>
+          <ul class="footer-list">
+            <li><a href="#brand-terms">Умови гарантії за брендами</a></li>
+            <li><a href="#service-request">Підбір запчастин за моделлю</a></li>
+            <li><button type="button" data-service-modal="delivery">Доставка й оплата</button></li>
+            <li><button type="button" data-service-modal="returns">Повернення (14 днів)</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Склади та сервісні бази</h4>
+          <ul class="footer-list">
+            <li>Львів · Київ · Дніпро</li>
+            <li>Пн–Пт 09:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OVERLAYS -->
+  <div id="backdrop" class="backdrop"></div>
+  <aside id="cartDrawer" class="drawer" aria-label="Кошик">
+    <div style="padding:20px 24px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+      <strong style="font-size:16px;color:var(--ink);">Кошик (<span data-cart-count="1">0</span>)</strong>
+      <button type="button" data-close-all="1" style="font-size:24px;">×</button>
+    </div>
+    <div id="cartItemsContainer" style="padding:22px 24px;overflow-y:auto;flex:1;"></div>
+    <div id="cartSummaryFooter" style="padding:20px 24px;border-top:1px solid var(--border);background:var(--sand);"></div>
+  </aside>
+
+  <aside id="mobNavDrawer" class="mob-nav-drawer" aria-label="Мобільне меню">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:18px;">
+      <strong style="font-size:18px;letter-spacing:0.1em;color:var(--ink);">BOGEMIA</strong>
+      <button type="button" data-close-all="1" style="font-size:24px;">×</button>
+    </div>
+    <nav style="display:flex;flex-direction:column;gap:14px;font-size:15.5px;font-weight:600;">
+      <a href="./index.html">Головна</a>
+      <a href="./ferroli-titano-twin.html">Ferroli Titano Twin</a>
+      <a href="./index.html#manufacturers">Виробники</a>
+      <a href="./index.html#installers">Монтажникам</a>
+      <a href="./service.html" data-close-all="1">Гарантія та сервіс</a>
+    </nav>
+  </aside>
+
+  <div id="dialogModal" class="modal" role="dialog" aria-modal="true">
+    <button type="button" data-close-all="1" style="position:absolute;top:16px;right:18px;font-size:24px;color:var(--ink);">×</button>
+    <div id="dialogModalBody"></div>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+  <script>
+    document.getElementById("servicePageForm")?.addEventListener("submit", function (e) {
+      e.preventDefault();
+      this.style.display = "none";
+      document.getElementById("serviceFormSuccess").style.display = "block";
+    });
+  </script>
+</body>
+</html>

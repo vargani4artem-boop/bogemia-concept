@@ -21,7 +21,7 @@ window.BOGEMIA_DATA = {
       priceFrom: 19850,
       image: "./assets/img/drazice-one.webp",
       imageSm: "./assets/img/drazice-one-sm.webp",
-      url: "./ferroli-titano-twin.html?series=drazice-one#series-preview",
+      url: "#drazice-okhe-one",
       isPreviewSeries: true,
       ctaLabel: "Переглянути серію"
     },
@@ -34,7 +34,7 @@ window.BOGEMIA_DATA = {
       priceFrom: 15606,
       image: "./assets/img/drazice-okce.webp",
       imageSm: "./assets/img/drazice-okce-sm.webp",
-      url: "./ferroli-titano-twin.html?series=drazice-okce#series-preview",
+      url: "#drazice-okce-50-200",
       isPreviewSeries: true,
       ctaLabel: "Переглянути серію"
     }
@@ -157,7 +157,7 @@ window.BOGEMIA_DATA = {
     country: "Італія",
     seriesName: "Ferroli Titano Twin",
     mainDistinction: "Ультраплоский двобаковий корпус глибиною від 24,8 см для монтажу в нішу або шафу — швидкий нагрів першого душу, стабільна температура та керування по Wi-Fi.",
-    warrantySummary: "2 роки повної офіційної гарантії ТМ «Богемія» · Сервісна підтримка та оригінальні запчастини на складах у Львові, Києві та Дніпрі.",
+    warrantySummary: "Баки (Blue Forever) — 5 років гарантії виробника; електрична частина та Wi-Fi модуль — 2 роки офіційної гарантії ТМ «Богемія».",
     deliverySummary: "Відправка зі складів Львів, Київ, Дніпро за 24 години (Нова Пошта або безкоштовний самовивіз). Повернення та обмін протягом 14 днів.",
     paymentSummary: "Карткою онлайн (Apple Pay / Google Pay), Оплата частинами (Monobank, ПриватБанк, Абанк), безготівковий рахунок із ПДВ.",
     variants: [
