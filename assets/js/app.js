@@ -208,10 +208,25 @@
             <h3 style="font-size:18.5px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:10px;">${p.title}</h3>
             <p style="font-size:14px;color:var(--muted);">${p.excerpt}</p>
           </div>
-          <a href="${p.modelHref}" style="font-size:13.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px;">${p.modelLabel}</a>
+          <a href="${p.modelHref}" ${p.previewSeriesName ? `data-blog-drazice="${p.previewSeriesName}"` : ""} style="font-size:13.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px;">${p.modelLabel}</a>
         </article>`
         )
         .join("");
+
+      blogWrap.querySelectorAll("[data-blog-drazice]").forEach((lnk) => {
+        lnk.addEventListener("click", (e) => {
+          e.preventDefault();
+          const sName = lnk.getAttribute("data-blog-drazice");
+          openModal(`
+            <span class="kicker">Прев'ю серій Dražice</span>
+            <h3 style="font-size:22px;font-weight:700;color:var(--ink);margin-bottom:10px;">Лінійки ${sName}</h3>
+            <p style="font-size:14.5px;color:var(--muted);margin-bottom:18px;">
+              Окремі сторінки обох серій Dražice із сухим керамічним ТЕНом розгортаються за тим самим єдиним шаблоном після узгодження зразка картки товару.
+            </p>
+            <a href="#flagship-series" class="btn-dark" data-close-all="1" style="min-height:46px;">Переглянути картки серій на головній →</a>
+          `);
+        });
+      });
     }
   }
 

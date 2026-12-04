@@ -143,8 +143,9 @@ window.BOGEMIA_DATA = {
       tag: "Жорстка вода і ресурс",
       title: "Сухий керамічний ТЕН проти зануреного мідного: що відбувається всередині бака через 3 роки",
       excerpt: "Чому сталева гільза усуває гальванічну корозію і дозволяє обслуговувати водонагрівач без зливу води з системи.",
-      modelLabel: "Серії Dražice OKHE ONE та OKCE →",
-      modelHref: "./ferroli-titano-twin.html#comparison"
+      modelLabel: "Серії Dražice OKHE ONE та OKCE (прев'ю) →",
+      modelHref: "#preview-drazice-series",
+      previewSeriesName: "Dražice OKHE ONE та Dražice OKCE 50–200"
     },
     {
       tag: "Інженерія котельні",
