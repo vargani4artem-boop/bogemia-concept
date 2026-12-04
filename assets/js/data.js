@@ -21,9 +21,9 @@ window.BOGEMIA_DATA = {
       priceFrom: 19850,
       image: "./assets/img/drazice-one.webp",
       imageSm: "./assets/img/drazice-one-sm.webp",
-      url: "#drazice-okhe-one",
+      url: "#preview-drazice-one",
       isPreviewSeries: true,
-      ctaLabel: "Переглянути серію"
+      ctaLabel: "Сторінка серії (прев'ю)"
     },
     {
       id: "drazice-okce",
@@ -34,9 +34,9 @@ window.BOGEMIA_DATA = {
       priceFrom: 15606,
       image: "./assets/img/drazice-okce.webp",
       imageSm: "./assets/img/drazice-okce-sm.webp",
-      url: "#drazice-okce-50-200",
+      url: "#preview-drazice-okce",
       isPreviewSeries: true,
-      ctaLabel: "Переглянути серію"
+      ctaLabel: "Сторінка серії (прев'ю)"
     }
   ],
 
@@ -47,7 +47,8 @@ window.BOGEMIA_DATA = {
       summary: "Ультраплоскі моделі для ніш, бойлери з сухим керамічним ТЕНом, непрямого та комбінованого нагріву.",
       seriesLinks: ["Ferroli Titano Twin", "Dražice OKHE ONE", "Dražice OKCE", "Dražice OKC NTR"],
       image: "./assets/img/ferroli-twin-sm.webp",
-      href: "./ferroli-titano-twin.html"
+      href: "#preview-cat-boilers",
+      isPreviewCategory: true
     },
     {
       id: "solid-boilers",
@@ -55,7 +56,8 @@ window.BOGEMIA_DATA = {
       summary: "Піролізні дров'яні, автоматичні пелетні та чавунні котли з Чехії та Словаччини потужністю 15–100 кВт.",
       seriesLinks: ["Atmos DC S", "Atmos D PX", "Attack DP Profi", "Attack FD"],
       image: "./assets/img/atmos-boiler-sm.webp",
-      href: "#manufacturers"
+      href: "#preview-cat-solid",
+      isPreviewCategory: true
     },
     {
       id: "electric-gas",
@@ -63,7 +65,8 @@ window.BOGEMIA_DATA = {
       summary: "Тихі чеські й італійські електрокотли з плавною модуляцією та чавунні газові системи.",
       seriesLinks: ["Mora-Top Electra", "Ferroli LEB", "Attack EZ / EKO"],
       image: "./assets/img/drazice-one-sm.webp",
-      href: "#manufacturers"
+      href: "#preview-cat-elec",
+      isPreviewCategory: true
     },
     {
       id: "buffer-tanks",
@@ -71,7 +74,8 @@ window.BOGEMIA_DATA = {
       summary: "Буферні ємності Dražice 300–2000 л для економії палива до 35% та роботи за нічним тарифом.",
       seriesLinks: ["Dražice NAD", "Dražice NADO", "Ізоляція Symbio"],
       image: "./assets/img/atmos-boiler-sm.webp",
-      href: "#manufacturers"
+      href: "#preview-cat-buffers",
+      isPreviewCategory: true
     },
     {
       id: "parts",
@@ -79,7 +83,7 @@ window.BOGEMIA_DATA = {
       summary: "Оригінальні керамічні й фланцеві ТЕНи, магнієві аноди, групи безпеки, плати керування.",
       seriesLinks: ["Сухі ТЕНи TPK", "Групи безпеки", "Оригінальні плати"],
       image: "./assets/img/drazice-okce-sm.webp",
-      href: "#service-warranty"
+      href: "./service.html#service-request"
     }
   ],
 

@@ -31,8 +31,8 @@
       catEl.innerHTML = D.categories
         .map(
           (c) => `
-        <a href="${c.href}" class="drop-cat-link" data-close-drop="1">
-          <strong style="font-size:14.5px;color:var(--ink);display:block;margin-bottom:4px;">${c.name}</strong>
+        <a href="${c.href}" class="drop-cat-link" data-close-drop="1" ${c.isPreviewCategory ? `data-cat-preview="${c.id}"` : ""}>
+          <strong style="font-size:14.5px;color:var(--ink);display:block;margin-bottom:4px;">${c.name} ${c.isPreviewCategory ? '<span style="font-size:11px;font-weight:600;color:var(--muted);">(прев\'ю)</span>' : ""}</strong>
           <span style="font-size:12px;color:var(--muted);">${c.seriesLinks.join(" · ")}</span>
         </a>`
         )
@@ -162,12 +162,12 @@
       catsWrap.innerHTML = D.categories
         .map(
           (c) => `
-        <a href="${c.href}" class="cat-card">
+        <a href="${c.href}" class="cat-card" ${c.isPreviewCategory ? `data-cat-preview="${c.id}"` : ""}>
           <img src="${c.image}" alt="${c.name}" width="400" height="240" loading="lazy" decoding="async">
           <div class="cat-card-body">
             <h3 class="cat-card-title">${c.name}</h3>
             <p class="cat-card-desc">${c.summary}</p>
-            <span style="margin-top:auto;font-size:13px;font-weight:700;color:var(--ink);">Перейти →</span>
+            <span style="margin-top:auto;font-size:13px;font-weight:700;color:var(--ink);">${c.isPreviewCategory ? "Прев'ю розділу →" : "Перейти →"}</span>
           </div>
         </a>`
         )
@@ -613,6 +613,22 @@
       document.getElementById("mobNavDrawer")?.classList.add("open");
     }
     if (e.target.closest("[data-close-all]") || e.target.id === "backdrop") closeAll();
+
+    const catPrev = e.target.closest("[data-cat-preview]");
+    if (catPrev) {
+      e.preventDefault();
+      const cid = catPrev.getAttribute("data-cat-preview");
+      const cat = D.categories.find((x) => x.id === cid);
+      if (cat) {
+        openModal(`
+          <span class="kicker">Прев'ю сторінки категорії</span>
+          <h3 style="font-size:22px;font-weight:700;color:var(--ink);margin-bottom:8px;">${cat.name}</h3>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:14px;">У повному запуску цей розділ відкриває сторінку категорії з фільтрами за параметрами та швидким переходом до серій: <strong>${cat.seriesLinks.join(" · ")}</strong>.</p>
+          <a href="./ferroli-titano-twin.html" class="btn-dark" style="min-height:46px;">Переглянути готову товарну сторінку (Ferroli Titano Twin) →</a>
+        `);
+      }
+      return;
+    }
 
     const b2bBtn = e.target.closest("[data-open-b2b-modal]");
     if (b2bBtn) {
