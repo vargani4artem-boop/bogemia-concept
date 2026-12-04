@@ -143,9 +143,10 @@ window.BOGEMIA_DATA = {
       tag: "Жорстка вода і ресурс",
       title: "Сухий керамічний ТЕН проти зануреного мідного: що відбувається всередині бака через 3 роки",
       excerpt: "Чому сталева гільза усуває гальванічну корозію і дозволяє обслуговувати водонагрівач без зливу води з системи.",
-      modelLabel: "Серії Dražice OKHE ONE та OKCE (прев'ю) →",
-      modelHref: "#preview-drazice-series",
-      previewSeriesName: "Dražice OKHE ONE та Dražice OKCE 50–200"
+      links: [
+        { label: "Dražice OKHE ONE →", href: "#preview-drazice-one", previewSeries: "Dražice OKHE ONE", previewDetails: "Плоский чеський бойлер глибиною 30 см (об'єми 30, 50, 80, 100, 120 л) із сухим керамічним ТЕНом у сталевій гільзі — від 19 850 ₴." },
+        { label: "Dražice OKCE 50–200 →", href: "#preview-drazice-okce", previewSeries: "Dražice OKCE 50–200", previewDetails: "Класична чеська лінійка (50, 80, 100, 125, 160, 200 л) із сухим керамічним ТЕНом 2,2 кВт, ізоляцією 42 мм та 5-річною гарантією на бак — від 15 606 ₴." }
+      ]
     },
     {
       tag: "Інженерія котельні",

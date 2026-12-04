@@ -145,14 +145,7 @@
         card.addEventListener("click", (e) => {
           e.preventDefault();
           const sName = card.getAttribute("data-series-notice");
-          openModal(`
-            <span class="kicker">Узгодження єдиного шаблону</span>
-            <h3 style="font-size:22px;font-weight:700;color:var(--ink);margin-bottom:10px;">Лінійка ${sName}</h3>
-            <p style="font-size:14.5px;color:var(--muted);margin-bottom:18px;">
-              За затвердженим порядком робіт спершу погоджуємо єдиний шаблон товарної сторінки на прикладі <strong>Ferroli Titano Twin</strong>, після чого цей самий перевірений шаблон переносимо на обидві лінійки Dražice.
-            </p>
-            <a href="./ferroli-titano-twin.html" class="btn-dark" style="min-height:46px;">Переглянути готову картку Ferroli Titano Twin →</a>
-          `);
+          openSeriesPreviewModal(sName);
         });
       });
     }
@@ -200,31 +193,34 @@
     const blogWrap = document.getElementById("homeBlogGrid");
     if (blogWrap) {
       blogWrap.innerHTML = D.blogPosts
-        .map(
-          (p) => `
+        .map((p) => {
+          const linksHtml = p.links
+            ? `<div style="display:flex;flex-wrap:wrap;gap:14px;">` +
+              p.links
+                .map(
+                  (l) =>
+                    `<a href="${l.href}" data-preview-series="${l.previewSeries}" style="font-size:13.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;">${l.label}</a>`
+                )
+                .join("") +
+              `</div>`
+            : `<a href="${p.modelHref}" style="font-size:13.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px;">${p.modelLabel}</a>`;
+
+          return `
         <article class="blog-card">
           <div>
             <span class="kicker" style="margin-bottom:8px;">${p.tag}</span>
             <h3 style="font-size:18.5px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:10px;">${p.title}</h3>
             <p style="font-size:14px;color:var(--muted);">${p.excerpt}</p>
           </div>
-          <a href="${p.modelHref}" ${p.previewSeriesName ? `data-blog-drazice="${p.previewSeriesName}"` : ""} style="font-size:13.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px;">${p.modelLabel}</a>
-        </article>`
-        )
+          ${linksHtml}
+        </article>`;
+        })
         .join("");
 
-      blogWrap.querySelectorAll("[data-blog-drazice]").forEach((lnk) => {
+      blogWrap.querySelectorAll("[data-preview-series]").forEach((lnk) => {
         lnk.addEventListener("click", (e) => {
           e.preventDefault();
-          const sName = lnk.getAttribute("data-blog-drazice");
-          openModal(`
-            <span class="kicker">Прев'ю серій Dražice</span>
-            <h3 style="font-size:22px;font-weight:700;color:var(--ink);margin-bottom:10px;">Лінійки ${sName}</h3>
-            <p style="font-size:14.5px;color:var(--muted);margin-bottom:18px;">
-              Окремі сторінки обох серій Dražice із сухим керамічним ТЕНом розгортаються за тим самим єдиним шаблоном після узгодження зразка картки товару.
-            </p>
-            <a href="#flagship-series" class="btn-dark" data-close-all="1" style="min-height:46px;">Переглянути картки серій на головній →</a>
-          `);
+          openSeriesPreviewModal(lnk.getAttribute("data-preview-series"));
         });
       });
     }
@@ -572,6 +568,23 @@
         </form>
       `);
     });
+  }
+
+  function openSeriesPreviewModal(seriesName) {
+    const s = D.flagshipSeries.find((x) => x.name === seriesName) || D.flagshipSeries[1];
+    openModal(`
+      <span class="kicker">Прев'ю сторінки серії · ${s.brand}</span>
+      <h3 style="font-size:22px;font-weight:700;color:var(--ink);margin-bottom:8px;">${s.name}</h3>
+      <p style="font-size:14.5px;color:#2F2D2A;margin-bottom:10px;">${s.distinction}</p>
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">
+        Доступні об'єми: <strong>${s.volumesText}</strong> · Роздрібна ціна з ПДВ: <strong>від ${fmt(s.priceFrom)}</strong>.<br>
+        Повноцінна окрема сторінка серії запускається за єдиним шаблоном товарної сторінки після погодження концепту.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button type="button" class="btn-dark" data-open-b2b-modal="Запит по серії ${s.name}" style="min-height:46px;">Запитати наявність / ОПТ по ${s.name}</button>
+        <button type="button" class="btn-ghost" data-close-all="1" style="min-height:46px;">Закрити прев'ю</button>
+      </div>
+    `);
   }
 
   function closeAll() {
